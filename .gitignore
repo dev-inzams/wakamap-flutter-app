@@ -23,6 +23,10 @@ migrate_working_dir/
 # Local Laravel/Inertia website clone kept beside the Flutter app.
 /wakamap-web/
 
+# Old reference projects, not part of this Flutter repository.
+/backend/
+/frontend/
+
 # IntelliJ related
 *.iml
 *.ipr
