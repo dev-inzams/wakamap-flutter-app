@@ -1,0 +1,564 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer base {
+    :root {
+        --background: 0 0% 100%;
+        --foreground: 240 10% 3.9%;
+        --card: 0 0% 100%;
+        --card-foreground: 240 10% 3.9%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 240 10% 3.9%;
+        --primary: 240 5.9% 10%;
+        --primary-foreground: 0 0% 98%;
+        --secondary: 240 4.8% 95.9%;
+        --secondary-foreground: 240 5.9% 10%;
+        --muted: 240 4.8% 95.9%;
+        --muted-foreground: 240 3.8% 46.1%;
+        --accent: 240 4.8% 95.9%;
+        --accent-foreground: 240 5.9% 10%;
+        --destructive: 0 84.2% 60.2%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 240 5.9% 90%;
+        --input: 240 5.9% 90%;
+        --ring: 240 10% 3.9%;
+        --chart-1: 12 76% 61%;
+        --chart-2: 173 58% 39%;
+        --chart-3: 197 37% 24%;
+        --chart-4: 43 74% 66%;
+        --chart-5: 27 87% 67%;
+        --radius: 0.5rem;
+        --sidebar-background: 0 0% 98%;
+        --sidebar-foreground: 240 5.3% 26.1%;
+        --sidebar-primary: 240 5.9% 10%;
+        --sidebar-primary-foreground: 0 0% 98%;
+        --sidebar-accent: 240 4.8% 95.9%;
+        --sidebar-accent-foreground: 240 5.9% 10%;
+        --sidebar-border: 220 13% 91%;
+        --sidebar-ring: 217.2 91.2% 59.8%;
+
+        --primary-color: #066273;
+        --secondary-color: #000000;
+        --section-bg: #ffffff;
+    }
+
+    .dark {
+        --background: 240 10% 3.9%;
+        --foreground: 0 0% 98%;
+        --card: 240 10% 3.9%;
+        --card-foreground: 0 0% 98%;
+        --popover: 240 10% 3.9%;
+        --popover-foreground: 0 0% 98%;
+        --primary: 0 0% 98%;
+        --primary-foreground: 240 5.9% 10%;
+        --secondary: 240 3.7% 15.9%;
+        --secondary-foreground: 0 0% 98%;
+        --muted: 240 3.7% 15.9%;
+        --muted-foreground: 240 5% 64.9%;
+        --accent: 240 3.7% 15.9%;
+        --accent-foreground: 0 0% 98%;
+        --destructive: 0 62.8% 30.6%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 240 3.7% 15.9%;
+        --input: 240 3.7% 15.9%;
+        --ring: 240 4.9% 83.9%;
+        --chart-1: 220 70% 50%;
+        --chart-2: 160 60% 45%;
+        --chart-3: 30 80% 55%;
+        --chart-4: 280 65% 60%;
+        --chart-5: 340 75% 55%;
+        --sidebar-background: 240 5.9% 10%;
+        --sidebar-foreground: 240 4.8% 95.9%;
+        --sidebar-primary: 224.3 76.3% 48%;
+        --sidebar-primary-foreground: 0 0% 100%;
+        --sidebar-accent: 240 3.7% 15.9%;
+        --sidebar-accent-foreground: 240 4.8% 95.9%;
+        --sidebar-border: 240 3.7% 15.9%;
+        --sidebar-ring: 217.2 91.2% 59.8%;
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+
+    body {
+        @apply bg-background text-foreground;
+    }
+}
+
+.form-input {
+    @apply border rounded px-2 py-2 mb-0.5 text-sm w-full hover:outline-none focus:outline-none hover:border-blue-600;
+}
+
+.form-control {
+    @apply block bg-transparent w-full border outline-1 outline-[#B3B3B380] border-[#B3B3B380] rounded px-4 py-3 focus:outline-primary focus:border-primary;
+
+    &::placeholder {
+        @apply text-gray-400 text-base;
+    }
+}
+
+.ads_bg {
+    background-image: url('/assets/ads.jpg');
+}
+
+.auth-bg {
+    background-image: url('/assets/bg-auth.svg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/*site*/
+#main .color-primary {
+    color: var(--primary-color);
+}
+
+#main .blog-btn {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    border: 1px solid var(--primary-color);
+}
+
+body {
+    background-color: #F7F7F7;
+}
+
+#main #page-banner {
+    background-image: url('/assets/img/banner-bg.png');
+    background-size: cover;
+    height: 400px;
+    background-position: center;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    color: var(--primary-color);
+}
+
+#main h2 {
+    font-family: Montserrat;
+    font-style: normal;
+    font-weight: 600;
+}
+
+#main p {
+    font-family: Montserrat;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+}
+
+#main input[type="text"] {
+    background-color: #ffffff;
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+}
+
+#main input[type="email"] {
+    background-color: #ffffff;
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+}
+
+#main input[type="phone"] {
+    background-color: #ffffff;
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+}
+
+#main textarea {
+    background-color: #ffffff;
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+}
+
+#main input:focus {
+    outline: 1px solid var(--primary-color);
+}
+
+#main textarea:focus {
+    outline: 1px solid var(--primary-color);
+}
+
+#main .btn {
+    background-color: #D8A02F;
+    color: #ffffff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+/* navigate */
+#navigate {
+    background-image: url('/assets/img/banner-bg.png');
+    background-position: center;
+    background-size: cover;
+    padding: 90px 0;
+}
+
+p.nevigate-p {
+    font-weight: 700;
+}
+
+.box {
+    --color: var(--primary-color); /* the border color */
+    --border: 10px; /* the border thickness*/
+    --offset: 20px; /* control the offset*/
+    --gap: 5px; /* the gap on hover */
+
+    --_c: var(--color) var(--border), #0000 0 calc(100% - var(--border)), var(--color) 0;
+    --_o: calc(3 * var(--offset));
+    padding: calc(var(--gap) + var(--border)) calc(var(--gap) + var(--border) + var(--offset)) calc(var(--gap) + var(--border) + var(--offset)) calc(var(--gap) + var(--border));
+    background: linear-gradient(var(--_c)) var(--_o) var(--_o),
+    linear-gradient(90deg, var(--_c)) var(--_o) var(--_o);
+    background-size: calc(100% - var(--_o)) calc(100% - var(--_o));
+    background-repeat: no-repeat;
+    filter: grayscale(.4);
+    transition: .5s;
+    cursor: pointer;
+}
+
+.box:hover {
+    background-position: 0px 0px;
+    background-size: calc(100% - var(--offset)) calc(100% - var(--offset));
+    filter: grayscale(0);
+}
+
+
+@keyframes rotate {
+    100% {
+        transform: rotate(1turn);
+    }
+}
+
+
+#info-area {
+    margin-top: -40px;
+
+    h2 {
+        color: var(--primary-color);
+        font-weight: 700;
+    }
+}
+
+
+/* service */
+#service {
+    background-color: var(--section-bg);
+    margin-top: 50px;
+    padding: 50px 0;
+}
+
+.service-item {
+    border-bottom: 2px solid var(--primary-color);
+}
+
+img.service-img {
+    width: 300px;
+}
+
+.service-icon i {
+    font-size: 40px;
+    color: var(--primary-color);
+    padding: 7px;
+    border: 2px solid var(--primary-color);
+    border-radius: 5px;
+}
+
+.service-p {
+    font-size: 15px;
+}
+
+/* why-us */
+#why-us {
+    margin-top: 50px;
+    padding: 50px 0;
+}
+
+.find-way-img {
+    height: 310px;
+    border-radius: 10px;
+}
+
+/* find-way */
+#find-way {
+    background-color: var(--section-bg);
+    margin-top: 50px;
+    padding: 50px 0;
+}
+
+.way {
+    margin-top: 10px;
+    padding: 20px;
+    border: 2px solid var(--primary-color);
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.way i {
+    color: var(--primary-color);
+    font-size: 70px;
+    padding: 40px;
+}
+
+/* location */
+#location {
+    margin-top: 50px;
+}
+
+
+
+/* cataegory-card */
+
+#service-category {
+    margin-top: 50px;
+    padding: 50px 0;
+}
+
+.category-card {
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    padding: 0 15px 15px 15px;
+}
+
+
+/* accordion */
+.accordion-button {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 10px 10px;
+    border-radius: 8px;
+}
+
+.accordion-icon {
+    color: #ffffff;
+}
+
+/* Nearest Suggestions */
+#discover-nearby {
+    margin-top: 50px;
+    background-color: var(--section-bg);
+    padding: 50px 0;
+}
+
+.discover-nearby-left {
+    padding-right: 40px;
+}
+
+.key-benefits {
+    margin-top: 20px;
+}
+
+.download-the-app {
+    margin-top: 30px;
+}
+
+#contact {
+    margin-top: 50px;
+    padding: 50px 0;
+    background-image: url('/assets/img/contact.png');
+    background-size: cover;
+}
+
+.contact {
+    background-color: var(--primary-color);
+    padding: 20px 20px;
+    color: #ffffff;
+    border-radius: 10px;
+}
+
+#brand-logo {
+    margin: 50px 0;
+    padding: 30px 0;
+    background-color: var(--section-bg);
+}
+
+
+/* End Nearest Suggestions */
+
+/* blog */
+.bg-active {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    border-radius: 3px;
+}
+
+.blog-title::after {
+    content: '';
+    display: block;
+
+    width: 100%;
+    height: 100%;
+    opacity: 50%;
+    background-color: var(--primary-color);
+    margin-top: 10px;
+}
+
+
+/* footer */
+#footer {
+    background-color: var(--primary-color);
+    padding: 60px 0 100px 0;
+    color: #ffffff;
+    border-bottom: 1px solid #ffffff;
+}
+
+.brand img {
+    width: 200px;
+}
+
+.brand p {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+.brand .social-icon {
+    margin-top: 20px;
+}
+
+.brand .social-icon i {
+    font-size: 30px;
+    margin-right: 10px;
+}
+
+.watch-icon i {
+    font-size: 45px;
+}
+
+.footer-list {
+    list-style: none;
+    line-height: 50px;
+}
+
+@media screen and (max-width: 768px) {
+    #service {
+        padding: 0 10px;
+    }
+
+    #why-us {
+        padding: 0 10px;
+    }
+
+    #find-way {
+        padding: 0 10px;
+    }
+
+    #location {
+        padding: 0 10px;
+    }
+
+    .category-card {
+        height: 200px;
+        background-size: cover;
+        background-position: center;
+        border-radius: 10px;
+        padding: 0 15px 15px 15px;
+    }
+
+    #discover-nearby {
+        padding: 40px 10px;
+    }
+
+    #service-category {
+        padding: 0px 10px;
+    }
+
+    .discover-nearby-right {
+        padding-top: 30px;
+    }
+
+    #footer h2 {
+        font-size: 20px;
+    }
+
+    #footer {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    #footer .brand {
+        margin-bottom: 30px;
+    }
+
+    #footer .feature {
+        margin-bottom: 30px;
+    }
+
+    #footer .quick-link {
+        margin-bottom: 30px;
+    }
+
+    #copy-right p {
+        text-align: center;
+    }
+}
+
+/* copy-right */
+#copy-right {
+    background-color: var(--primary-color);
+    padding: 20px 0;
+    color: #ffffff;
+}
+
+
+/* section animation */
+/* Define the sliding animation */
+@keyframes slideInLeft {
+    from {
+        transform: translateX(-100%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        transform: translateX(100%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInBottom {
+    from {
+        transform: translateY(100%);
+    }
+    to {
+        transform: translateY(0);
+    }
+}
+
+/* Apply animation when section is in view */
+.section-left.in-view {
+    animation: slideInLeft 1s ease-out forwards;
+}
+
+.section-right.in-view {
+    animation: slideInRight 1s ease-out forwards;
+}
+
+.section-bottom.in-view {
+    animation: slideInBottom 1s ease-out forwards;
+}
+
+.bgSame {
+    background-image: url("/assets/img/Container.png")
+}
+
+.container {
+  @apply max-w-[1350px] mx-auto px-3 2xl:px-0;
+}

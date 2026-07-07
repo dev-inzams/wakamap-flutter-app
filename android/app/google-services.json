@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "626802069508",
+    "project_id": "waka-map-15f53",
+    "storage_bucket": "waka-map-15f53.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:626802069508:android:5ca0eb882917646e852551",
+        "android_client_info": {
+          "package_name": "com.oduwaglobal.waka"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0nsuae0NaYaFv2mZUvMxdUWWgzWeor-o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

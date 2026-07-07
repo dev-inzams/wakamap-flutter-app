@@ -1,0 +1,9 @@
+node_modules
+.idea
+.vercel
+dist
+logs
+.env
+.env.*
+!.env.example
+src/app/utils/firebase.json

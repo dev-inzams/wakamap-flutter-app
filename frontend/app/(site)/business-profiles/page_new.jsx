@@ -1,0 +1,223 @@
+import React from 'react';
+
+const Page = () => {
+    return (
+        <div className="min-h-screen">
+            {/* Hero Section */}
+            <section id="page-banner" className="bg-gradient-to-r from-blue-50 to-indigo-50 py-12 md:py-16">
+                <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+                        Business Profiles
+                    </h1>
+                    <p className="text-lg sm:text-xl text-gray-600 max-w-2xl mx-auto">
+                        Empowering businesses, one profile at a time!
+                    </p>
+                </div>
+            </section>
+
+            {/* Main Content Section */}
+            <section id="discover-nearby" className="py-16 md:py-24">
+                <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+                    <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                        {/* Content */}
+                        <div className="space-y-8">
+                            <div className="introduction">
+                                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+                                    Empowering Businesses, One Profile at a Time!
+                                </h2>
+                                <p className="text-base sm:text-lg text-gray-600 leading-relaxed">
+                                    Showcase your business to the right audience with WakaApp. Create a professional profile,
+                                    display your services, and connect with potential customers seamlessly. Your business
+                                    deserves to be seen.
+                                </p>
+                            </div>
+                            
+                            <div className="key-benefits">
+                                <h3 className="text-xl sm:text-2xl font-bold text-gray-900 mb-4">Key Benefits</h3>
+                                <ul className="space-y-3 text-gray-600">
+                                    <li className="flex items-start">
+                                        <span className="flex-shrink-0 w-6 h-6 bg-blue-500 rounded-full flex items-center justify-center mr-3 mt-0.5">
+                                            <svg className="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd"></path>
+                                            </svg>
+                                        </span>
+                                        Enhanced visibility for local businesses
+                                    </li>
+                                    <li className="flex items-start">
+                                        <span className="flex-shrink-0 w-6 h-6 bg-blue-500 rounded-full flex items-center justify-center mr-3 mt-0.5">
+                                            <svg className="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd"></path>
+                                            </svg>
+                                        </span>
+                                        Simple setup for professional profiles
+                                    </li>
+                                    <li className="flex items-start">
+                                        <span className="flex-shrink-0 w-6 h-6 bg-blue-500 rounded-full flex items-center justify-center mr-3 mt-0.5">
+                                            <svg className="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd"></path>
+                                            </svg>
+                                        </span>
+                                        Direct engagement with customers
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div className="download-the-app">
+                                <h3 className="text-xl sm:text-2xl font-bold text-gray-900 mb-4">Download the App</h3>
+                                <p className="text-base sm:text-lg text-gray-600 mb-6">Available on Google Play and App Store</p>
+                                <div className="flex flex-col sm:flex-row gap-4">
+                                    <a 
+                                        href="https://apps.apple.com/us/app/waka-map/id6751460065"
+                                        className="transition-transform hover:scale-105 hover:shadow-lg"
+                                    >
+                                        <img className="h-12 sm:h-14 w-auto" src="assets/img/app-store.png" alt="Download on App Store"/>
+                                    </a>
+                                    <a 
+                                        href="https://play.google.com/store/apps/details?id=com.oduwaglobal.waka"
+                                        className="transition-transform hover:scale-105 hover:shadow-lg"
+                                    >
+                                        <img className="h-12 sm:h-14 w-auto" src="assets/img/playstore.png" alt="Get it on Google Play"/>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        {/* Image */}
+                        <div className="order-first lg:order-last">
+                            <div className="relative">
+                                <img 
+                                    className="w-full h-auto rounded-2xl shadow-2xl" 
+                                    src="assets/img/Business-profile.png" 
+                                    alt="WakaApp Business Profile Feature"
+                                />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            {/* Contact Section */}
+            <section id="contact" className="bg-gray-50 py-16 md:py-24">
+                <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+                    <div className="max-w-4xl mx-auto">
+                        <div className="text-center mb-12">
+                            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Contact with us</h2>
+                            <p className="text-lg text-gray-600">
+                                If you have any questions or feedback, please don't hesitate to contact us.
+                            </p>
+                        </div>
+                        
+                        <div className="bg-white rounded-2xl shadow-xl p-8 md:p-12">
+                            <form className="space-y-6">
+                                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                    <div>
+                                        <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-2">
+                                            Name
+                                        </label>
+                                        <input 
+                                            className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors" 
+                                            type="text" 
+                                            name="name" 
+                                            id="name"
+                                            placeholder="Enter your name"
+                                        />
+                                    </div>
+                                    <div>
+                                        <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-2">
+                                            Email
+                                        </label>
+                                        <input 
+                                            className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors" 
+                                            type="email" 
+                                            name="email" 
+                                            id="email"
+                                            placeholder="Enter your email"
+                                        />
+                                    </div>
+                                </div>
+                                
+                                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                    <div>
+                                        <label htmlFor="subject" className="block text-sm font-medium text-gray-700 mb-2">
+                                            Subject
+                                        </label>
+                                        <input 
+                                            className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors" 
+                                            type="text" 
+                                            name="subject" 
+                                            id="subject"
+                                            placeholder="Enter your subject"
+                                        />
+                                    </div>
+                                    <div>
+                                        <label htmlFor="phone" className="block text-sm font-medium text-gray-700 mb-2">
+                                            Phone
+                                        </label>
+                                        <input 
+                                            className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors" 
+                                            type="tel" 
+                                            name="phone" 
+                                            id="phone"
+                                            placeholder="Enter your phone"
+                                        />
+                                    </div>
+                                </div>
+                                
+                                <div>
+                                    <label htmlFor="message" className="block text-sm font-medium text-gray-700 mb-2">
+                                        Message
+                                    </label>
+                                    <textarea 
+                                        className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors resize-none" 
+                                        name="message" 
+                                        id="message" 
+                                        rows="6"
+                                        placeholder="Enter your message"
+                                    ></textarea>
+                                </div>
+                                
+                                <div className="text-center">
+                                    <button 
+                                        type="submit"
+                                        className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-lg font-medium text-lg transition-colors shadow-lg hover:shadow-xl"
+                                    >
+                                        Submit Message
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            {/* Brand Section */}
+            <section id="brand-logo" className="py-16 md:py-24">
+                <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-12">
+                        WE WORKED WITH GLOBAL LARGEST BRAND
+                    </h2>
+                    <div className="logo-carousel">
+                        {/* Add your brand logos here */}
+                        <p className="text-gray-500 italic">Brand logos will be displayed here</p>
+                    </div>
+                </div>
+            </section>
+
+            {/* Map Section */}
+            <section id="map" className="w-full">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d14538.036278434305!2d88.62413395!3d24.36358815!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sbd!4v1737905621804!5m2!1sen!2sbd"
+                    width="100%" 
+                    height="400" 
+                    className="border-0 w-full h-[300px] sm:h-[400px] md:h-[500px]" 
+                    allowFullScreen="" 
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    title="WakaApp Location Map"
+                ></iframe>
+            </section>
+        </div>
+    );
+};
+
+export default Page;
